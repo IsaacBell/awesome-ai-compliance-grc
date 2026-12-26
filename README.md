@@ -47,6 +47,7 @@
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) - US federal framework for managing AI-related risks.
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) - The ten most critical vulnerabilities in LLM applications.
 - [AI Incident Database](https://incidentdatabase.ai) - Public database of real-world AI incidents for risk analysis.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) — Apache-2.0 command-line verifier for supported NeoMundi AI measurement archives. It runs locally and reports archive-integrity and supported attestation checks separately.
 
 ## Data Governance
 
